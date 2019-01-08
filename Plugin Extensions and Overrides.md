@@ -1,4 +1,11 @@
-The Online Utilities provides built-in compatibility for the plugins listed below.  The extensions or overrides provided by this plugin are also noted:
+The Online Utilities provides built-in compatibility for the plugins listed below.  The extensions or overrides provided by this plugin are also noted.
+
+## Navigation
+- [GravityForms](#gravityforms)
+- [UCF Degree Custom Post Type](#ucf-degree-custom-post-type)
+- [UCF Tuition and Fees Plugin](#ucf-tuition-and-fees-plugin)
+
+-----
 
 ## [GravityForms](https://www.gravityforms.com/)
 
