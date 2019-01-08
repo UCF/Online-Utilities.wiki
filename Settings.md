@@ -1,37 +1,13 @@
 ## Navigation
-- [{{Setting section 1}}](#{{setting-section-1}})
-- [{{Setting section 2}}](#{{setting-section-2}})
+- [Customizer Options](#customizer-options)
 
 -----
 
-## {{Setting section 1}}
+## Customizer Options
 
-### {{Setting A}}
-**Default**: {{default value}}
+### Fallback Email for Degree Information Forms (`degree_forms_fallback_email`)
+**Default**: `online@ucf.edu`
 
-{{Add field description and anything else that's notable about this setting}}
+Email address to send submission notifications to if a degree information request form has no other email address set to send to.  Degree information forms will send to the selected degree's contact email, if available, or a landing page's custom fallback email, if available, before falling back to this email address.
 
-### {{Setting B}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
------
-
-## {{Setting section 2}}
-
-### {{Setting C}}
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
-### {{Setting D}}
-
-**Default**: {{default value}}
-
-{{Add field description and anything else that's notable about this setting}}
-
------
-
-{{Edit available sections and settings under each as necessary!}}
+This option references the Online Child Theme's customizer option prefix to add this option to the "Forms" section defined in the child theme.

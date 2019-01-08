@@ -6,27 +6,25 @@
 
 ## Installation requirements
 
-This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+. {{Modify version numbers as needed!}}
+This plugin is developed and tested against WordPress 4.9.7+ and PHP 5.4.x+.
 
 While this plugin should work against any server running the [minimum requirements for WordPress installations](https://wordpress.org/about/requirements/), we cannot guarantee compatibility with, or provide support for, installations on non-LAMP stacks (e.g. Windows installations).
+
+### Activated theme
+While not explicitly required, this plugin is expected to be used with UCF's [Online-Child-Theme](https://github.com/UCF/Online-Child-Theme).  Usage with other themes is not supported.
 
 ### Required plugins
 These plugins *must* be activated for Online Utilities to function properly.
 
-{{Bulleted list of required plugins + links to readmes/documentation here}}
-
-### Supported plugins
-The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with Online Utilities.
-
-For more information on how these plugins are extended in Online Utilities, please see our [[Plugin Extensions and Overrides docs|Plugin Extensions and Overrides]].
-
-{{Bulleted list of supported plugins + links to readmes/documentation here}}
+- [GravityForms](https://www.gravityforms.com/)
+- [UCF Degree Custom Post Type](https://github.com/UCF/UCF-Degree-CPT-Plugin)
+- [UCF Tuition and Fees Plugin](https://github.com/UCF/UCF-Tuition-Fees-Plugin)
 
 -----
 
 ## Installation instructions
 
-Before getting started: make sure you've satisfied all the [installation requirements](#installation-requirements), and that any required plugins or recommended plugins that you wish to use are **installed and activated**.
+Before getting started: make sure you've satisfied all the [installation requirements](#installation-requirements), and that plugin requirements noted above are **installed and activated**.
 
 1. Install the plugin:**
 
@@ -51,8 +49,6 @@ Before getting started: make sure you've satisfied all the [installation require
       See the [WP-CLI docs](https://developer.wordpress.org/cli/commands/plugin/install/) for more information.
 
 2. Activate the plugin: from your site's admin, click "Plugins" in the admin menu, find Online Utilities in the list of plugins, and click "Activate".
-
-3. Configure the plugin: Navigate to Settings > Online Utilities{{Update this path as necessary!!}}, and update any default plugin settings as necessary for your site.  See the [[plugin settings docs|Settings]] for detailed information on available options.
 
 That's it! Now you're ready to start using this plugin.
 
